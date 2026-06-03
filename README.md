@@ -1,8 +1,8 @@
 # Mi Primer Repositorio
 
-Bienvenido a este repositorio de practica.
+Bienvenido a este repositorio de práctica.
 
-## Descripcion
+## Descripción
 
 Este proyecto es para aprender a usar Git y GitHub.
 
